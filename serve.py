@@ -33,7 +33,7 @@ import taskbridge
 logging.basicConfig(level=logging.INFO, stream=sys.stderr)
 log = logging.getLogger(__name__)
 
-MODEL = os.environ["MODEL_NAME"]
+MODEL = os.environ.get("MODEL_NAME", "gemini-4-neon")
 # The model's highest reasoning level: max for Claude, GLM, GPT-6 and
 # DeepSeek-V4, high for the others (Gemini refuses max). REASONING_EFFORT
 # overrides it.
